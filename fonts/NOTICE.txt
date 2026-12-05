@@ -1,0 +1,13 @@
+Fonts in this directory
+
+DejaVu Sans, DejaVu Sans Bold and DejaVu Serif Bold, copied from the
+system DejaVu font package so the renderer does not depend on the
+machine's installed fonts.
+
+DejaVu fonts are copyright (c) 2003-2026 Bitstream, Inc. and the DejaVu
+contributors, and are released under the DejaVu license, a permissive
+license based on the Bitstream Vera license that allows redistribution,
+including in modified form, provided the copyright and permission
+notices are kept. The full license text is embedded in each font file
+and published at https://dejavu-fonts.github.io/ — see the "License"
+section there. No font files were modified.
